@@ -87,7 +87,7 @@ M104 S[nozzle_temperature_initial_layer]
 {endif}
 
 BOX_NOZZLE_CLEAN
-FINE_G28_Z EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
+FINE_G28_Z EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] AWAIT_SEC=50
 
 ;PURGE
 M104 S[nozzle_temperature_initial_layer]
